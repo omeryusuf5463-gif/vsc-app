@@ -1,0 +1,36 @@
+.page {
+  padding: 24px 32px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.hero {
+  margin-bottom: 32px;
+}
+
+.hero h1 {
+  font-size: 36px;
+  font-weight: 800;
+  color: #f0f0f0;
+  margin-bottom: 8px;
+}
+
+.red { color: #e50914; }
+
+.hero p {
+  color: #888;
+  font-size: 15px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 20px;
+}
+
+.loading {
+  text-align: center;
+  padding: 80px;
+  color: #666;
+  font-size: 18px;
+}

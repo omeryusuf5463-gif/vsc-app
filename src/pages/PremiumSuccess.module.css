@@ -1,0 +1,52 @@
+.page {
+  min-height: 70vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 32px;
+  gap: 16px;
+}
+
+.icon {
+  font-size: 72px;
+}
+
+.spinner {
+  font-size: 48px;
+  animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+
+.page h2 {
+  font-size: 32px;
+  font-weight: 800;
+  color: #f0f0f0;
+}
+
+.page p {
+  color: #888;
+  font-size: 16px;
+  max-width: 400px;
+}
+
+.btn {
+  display: inline-block;
+  background: #e50914;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 700;
+  padding: 13px 32px;
+  border-radius: 10px;
+  margin-top: 8px;
+  transition: background 0.2s;
+}
+
+.btn:hover {
+  background: #b0060f;
+}

@@ -1,0 +1,36 @@
+.bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  display: flex;
+  background: #111;
+  border-top: 1px solid #222;
+  height: 64px;
+}
+
+.item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  font-size: 11px;
+  color: #777;
+  transition: color 0.2s;
+}
+
+.item:hover {
+  color: #ccc;
+}
+
+.active {
+  color: #e50914;
+}
+
+.icon {
+  font-size: 20px;
+  line-height: 1;
+}
